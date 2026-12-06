@@ -1,2 +1,2 @@
 # Plot_DeepReRU
-Deep Neural Networkを用いた自分史グラフ用をplotするMATLABコード
+Deep Neural Networkを用いた自分史グラフをplotするMATLABコード
